@@ -1,11 +1,9 @@
 ***
-Proyecto II – Gladiators GBP
-Genetic, Pathfinding & Backtrack
-Instituto Tecnológico de Costa Rica 
-Área de Ingeniería en Computadores
-Algoritmos y Estructuras de Datos II (CE 2103)
-Primer Semestre 2019
-Valor 20%
+Proyecto II – Gladiators GBP. Genetic, Pathfinding & Backtrack
+
+Instituto Tecnológico de Costa Rica. Área de Ingeniería en Computadores
+
+Algoritmos y Estructuras de Datos II (CE 2103). Primer Semestre 2019
 ***
 Estudiantes: 
 * Tatiana Chacón Mora
