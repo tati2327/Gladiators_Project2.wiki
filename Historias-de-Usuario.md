@@ -170,85 +170,85 @@
 ***
 
 
-> ### Tareas por Historia de Usuario
+### Tareas por Historia de Usuario
 > * Historia de Usuario 1:
 1. Crear una matriz 10x10
 2. Imprimir la matriz en pantalla
 > * Historia de Usuario 2:
 1. Crear diferentes ventanas donde estén menú principal, juego, datos y gráfica después de finalizado el juego. 
-2. Poder pasar de una a otra ventana por medio de botones o de ciertas acciones (que se haya terminado el juego) 
-* > Historia de Usuario 3:`
-Crear una clase torre
-Crear 3 clases que hereden de esta clase y que tengan diferentes características 
-Colocar aleatoriamente 3 torres de cualquier tipo en la matriz de 10x10
-Historia de Usuario 4:
-Hacer una función que reciba una lista de coordenadas 
-Hacer que el gladiador se mueva según las coordenadas que está recibiendo de dicha lista
-Mostrar gráficamente el movimiento del gladiador
-Historia de Usuario 5:
-Hacer clase torre
-Hacer clase flechas
-Historia de Usuario 6:
-Implementar el algoritmo A*
-Hacer pruebas que determine que el algoritmo funciona correctamente
-Historia de Usuario 7:
-Crear un algoritmo genético 
-Crear una población base
-Historia de Usuario 8:
-Crear la clase gladiador 
-Asignar todas las variables importantes al gladiador
-Asignar una resistencia según diferentes características 
-Unir el algoritmo genético con la clase gladiador
-Historia de Usuario 9:
-Aplicar el algoritmo funcional A* a la matriz de 10x10
-Que el algoritmo retorne una lista de coordenadas x, y para enviarlas al gladiador y este se mueva
-Historia de Usuario 10:
-Hacer diferentes iteraciones metiendo gladiadores al laberinto 
-Cada vez que un gladiador entre es una iteración 
-Llevar un contador de estas iteraciones
-Historia de Usuario 11:
-Hacer que el gladiador llegue al final del laberinto
-Enviar un booleano de si llegó o no para llevar un seguimiento del gladiador
-Historia de Usuario 12:
-Hacer un servidor 
-Hacer un cliente 
-Comunicarlos y enviar mensajes entre ellos
-Historia de Usuario 13:
-Cada iteración agregar aleatoriamente tres torretas
-Correr el algoritmo A*, sí no tiene solución reacomodar las torretas
-Historia de Usuario 14:
-Hacer que las torres ataquen a los gladiadores 
-Animar la flecha de una torre hacia un gladiador
-Historia de Usuario 15:
-Imprimir en pantalla la generación del gladiador  y sus características 
-Historia de Usuario 16:
-Poner un cronómetro desde que el gladiador entra al laberinto hasta que sale o muere
-Historia de Usuario 17:
-Seleccionar el gladiador más fuerte de una población basándose en sus características y enviarlo al laberinto
-Historia de Usuario 18:
-Bajar la resistencia del gladiador sí es golpeado por una torre
-Identificar qué el gladiador está a pasando cerca de una torre y atacarlo.
-Historia de Usuario 19:
-Después de que un gladiador terminó, enviarlo de vuelta
-Traer otro gladiador mejor calificado después de la mutación 
-Historia de Usuario 20:
-Aplicar el algoritmo genético a la población después de cada iteración 
-Eliminar los más débiles 
-Historia de Usuario 21:
-Enviar información de cada gladiador al cliente para que lo imprima
-Enviar información al cliente del gladiador que entra al laberinto 
-Enviar información al cliente de las funciones que tiene que correr 
-Historia de Usuario 22:
-Cuando el juego termine presentar un gráfico de la mejora de los gladiadores a través del tiempo
-Abrir una pantalla nueva para imprimir la información y el gráfico 
-Historia de Usuario 23:
-Cada 3 iteraciones si un jugador se mueve mover una posición todas las torres
-Correr el A* y si no hay solución reacomodarlas
-Historia de Usuario 24:
-Tener toda la información de todos los gladiadores que han pasado al laberinto (puede ser un txt) 
-Historia de Usuario 25:
-Finalizar el juego
-Condición de parada para cerrar venta
-Desplegar el gráfico de progreso
+2. Poder pasar de una a otra ventana por medio de botones o de ciertas acciones (que se haya terminado el juego)
+> * Historia de Usuario 3:
+1. Crear una clase torre
+2. Crear 3 clases que hereden de esta clase y que tengan diferentes características 
+3. Colocar aleatoriamente 3 torres de cualquier tipo en la matriz de 10x10
+> * Historia de Usuario 4:
+1. Hacer una función que reciba una lista de coordenadas 
+2. Hacer que el gladiador se mueva según las coordenadas que está recibiendo de dicha lista
+3. Mostrar gráficamente el movimiento del gladiador
+> * Historia de Usuario 5:
+1. Hacer clase torre
+2. Hacer clase flechas
+> * Historia de Usuario 6:
+1. Implementar el algoritmo A*
+2. Hacer pruebas que determine que el algoritmo funciona correctamente
+> * Historia de Usuario 7:
+1. Crear un algoritmo genético 
+2. Crear una población base
+> * Historia de Usuario 8:
+1. Crear la clase gladiador 
+2. Asignar todas las variables importantes al gladiador
+3. Asignar una resistencia según diferentes características 
+4. Unir el algoritmo genético con la clase gladiador
+> * Historia de Usuario 9:
+1. Aplicar el algoritmo funcional A* a la matriz de 10x10
+2. Que el algoritmo retorne una lista de coordenadas x, y para enviarlas al gladiador y este se mueva
+> * Historia de Usuario 10:
+1. Hacer diferentes iteraciones metiendo gladiadores al laberinto 
+2. Cada vez que un gladiador entre es una iteración 
+3. Llevar un contador de estas iteraciones
+> * Historia de Usuario 11:
+1. Hacer que el gladiador llegue al final del laberinto
+2. Enviar un booleano de si llegó o no para llevar un seguimiento del gladiador
+> * Historia de Usuario 12:
+1. Hacer un servidor 
+2. Hacer un cliente 
+3. Comunicarlos y enviar mensajes entre ellos
+> * Historia de Usuario 13:
+1. Cada iteración agregar aleatoriamente tres torretas
+2. Correr el algoritmo A*, sí no tiene solución reacomodar las torretas
+> * Historia de Usuario 14:
+1. Hacer que las torres ataquen a los gladiadores 
+2. Animar la flecha de una torre hacia un gladiador
+> * Historia de Usuario 15:
+1. Imprimir en pantalla la generación del gladiador  y sus características 
+> * Historia de Usuario 16:
+1. Poner un cronómetro desde que el gladiador entra al laberinto hasta que sale o muere
+> * Historia de Usuario 17:
+1. Seleccionar el gladiador más fuerte de una población basándose en sus características y enviarlo al laberinto
+> * Historia de Usuario 18:
+1. Bajar la resistencia del gladiador sí es golpeado por una torre
+2. Identificar qué el gladiador está a pasando cerca de una torre y atacarlo.
+> * Historia de Usuario 19:
+1. Después de que un gladiador terminó, enviarlo de vuelta
+2. Traer otro gladiador mejor calificado después de la mutación 
+> * Historia de Usuario 20:
+1. Aplicar el algoritmo genético a la población después de cada iteración 
+2. Eliminar los más débiles 
+> * Historia de Usuario 21:
+1. Enviar información de cada gladiador al cliente para que lo imprima
+2. Enviar información al cliente del gladiador que entra al laberinto 
+3. Enviar información al cliente de las funciones que tiene que correr 
+> * Historia de Usuario 22:
+1. Cuando el juego termine presentar un gráfico de la mejora de los gladiadores a través del tiempo
+2. Abrir una pantalla nueva para imprimir la información y el gráfico 
+> * Historia de Usuario 23:
+1. Cada 3 iteraciones si un jugador se mueve mover una posición todas las torres
+2. Correr el A* y si no hay solución reacomodarlas
+> * Historia de Usuario 24:
+1. Tener toda la información de todos los gladiadores que han pasado al laberinto (puede ser un txt) 
+> * Historia de Usuario 25:
+1. Finalizar el juego
+2. Condición de parada para cerrar venta
+3. Desplegar el gráfico de progreso
 > > 
 ***
