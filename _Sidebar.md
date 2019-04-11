@@ -5,7 +5,7 @@
 * [Historias de Usuario](https://github.com/tati2327/Gladiators_Project2/wiki/Historias-de-Usuario)
 * [Minimal System Span](https://github.com/tati2327/Gladiators_Project2/wiki/Minimal-System-Span)
 * [Descripción de estructuras](https://github.com/tati2327/Gladiators_Project2/wiki/Descripci%C3%B3n-de-estructuras)
-* [Algoritmos Desarrollados](https://github.com/tati2327/Scrabble_Proyecto1/wiki/Algoritmos-Desarrollados)
+* [Algoritmos Desarrollados](https://github.com/tati2327/Gladiators_Project2/wiki/Algoritmos-Desarrollados)
 * [Problemas en forma de BUGS](https://github.com/tati2327/Gladiators_Project2/wiki/Problemas-en-forma-de-BUGS)
 
 **Diagramas**
