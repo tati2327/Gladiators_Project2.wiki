@@ -1,6 +1,6 @@
 **Gladiators GBP**
 
-* [Inicio](https://github.com/tati2327/Scrabble_Proyecto1/wiki)
+* [Inicio](https://github.com/tati2327/Gladiators_Project2/wiki)
 * [Descripción del problema](https://github.com/tati2327/Gladiators_Project2/wiki/Descripci%C3%B3n-del-problema)
 * [Historias de Usuario](https://github.com/tati2327/Gladiators_Project2/wiki/Historias-de-Usuario)
 * [Minimal System Span](https://github.com/tati2327/Gladiators_Project2/wiki/Minimal-System-Span)
