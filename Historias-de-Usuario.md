@@ -178,9 +178,7 @@
 > 1. Crear diferentes ventanas donde estén menú principal, juego, datos y gráfica después de finalizado el juego. 
 > 2. Poder pasar de una a otra ventana por medio de botones o de ciertas acciones (que se haya terminado el juego)
 * Historia de Usuario 3:
-> 1. Crear una clase torre
-> 2. Crear 3 clases que hereden de esta clase y que tengan diferentes características 
-> 3. Colocar aleatoriamente 3 torres de cualquier tipo en la matriz de 10x10
+> 1. Colocar aleatoriamente 3 torres de cualquier tipo en la matriz de 10x10
 * Historia de Usuario 4:
 > 1. Hacer una función que reciba una lista de coordenadas 
 > 2. Hacer que el gladiador se mueva según las coordenadas que está recibiendo de dicha lista
