@@ -1,9 +1,9 @@
 
-### > Historia de Usuario 1 / Interfaz
+### Historia de Usuario 1 || _Interfaz_
 
 ***
 
-* Como desarrollador se quiere imprimir una matriz de 10x10 de juego para que el que el juegue pueda visualizar el movimiento del gladiador. 
+> * Como desarrollador se quiere imprimir una matriz de 10x10 de juego para que el que el juegue pueda visualizar el movimiento del gladiador. 
 
 
 ### > Historia de Usuario 2 / Interfaz
@@ -171,9 +171,9 @@
 
 
 ### Tareas por Historia de Usuario
-> * Historia de Usuario 1:
-1. Crear una matriz 10x10
-2. Imprimir la matriz en pantalla
+ * Historia de Usuario 1:
+> 1. Crear una matriz 10x10
+> 2. Imprimir la matriz en pantalla
 > * Historia de Usuario 2:
 1. Crear diferentes ventanas donde estén menú principal, juego, datos y gráfica después de finalizado el juego. 
 2. Poder pasar de una a otra ventana por medio de botones o de ciertas acciones (que se haya terminado el juego)
