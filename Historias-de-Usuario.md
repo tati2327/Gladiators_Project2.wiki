@@ -74,7 +74,7 @@
 > * Como desarrollador se quiere saber si el gladiador logró o no logró salir del laberinto para terminar el juego o enviar a otro gladiador
 
 
-### Historia de Usuario 12 || _ Servidor-Cliente_
+### Historia de Usuario 12 || _Servidor-Cliente_
 
 ***
 
