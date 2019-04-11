@@ -174,10 +174,10 @@
 > * Historia de Usuario 1:
 1. Crear una matriz 10x10
 2. Imprimir la matriz en pantalla
-Historia de Usuario 2:
-Crear diferentes ventanas donde estén menú principal, juego, datos y gráfica después de finalizado el juego. 
-Poder pasar de una a otra ventana por medio de botones o de ciertas acciones (que se haya terminado el juego) 
-Historia de Usuario 3:
+> * Historia de Usuario 2:
+1. Crear diferentes ventanas donde estén menú principal, juego, datos y gráfica después de finalizado el juego. 
+2. Poder pasar de una a otra ventana por medio de botones o de ciertas acciones (que se haya terminado el juego) 
+* > Historia de Usuario 3:`
 Crear una clase torre
 Crear 3 clases que hereden de esta clase y que tengan diferentes características 
 Colocar aleatoriamente 3 torres de cualquier tipo en la matriz de 10x10
