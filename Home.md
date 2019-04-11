@@ -1,6 +1,6 @@
 # Gladiators GBP
 
-![HOME](https://github.com/tati2327/Gladiators_Project2/blob/master/img_gladeador.jpg)
+![HOME](https://github.com/tati2327/Gladiators_Project2/blob/master/Imagenes/img_gladeador.jpg)
 
 ***
 _Proyecto II – Gladiators GBP. Genetic, Pathfinding & Backtrack_
