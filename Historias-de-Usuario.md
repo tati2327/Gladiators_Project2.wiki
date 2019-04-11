@@ -1,9 +1,7 @@
 
 ***
 
-> Historia de Usuario 1
-
-Interfaz
+> Historia de Usuario 1 / Interfaz
 
 ***
 
