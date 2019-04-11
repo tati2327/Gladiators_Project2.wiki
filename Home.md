@@ -1,4 +1,7 @@
 # Gladiators GBP
+
+![HOME](https://github.com/tati2327/Gladiators_Project2/blob/master/img_gladeador.jpg)
+
 ***
 Proyecto II – Gladiators GBP. Genetic, Pathfinding & Backtrack
 
@@ -11,4 +14,3 @@ Estudiantes:
 * Pablo Carmona Ulate
 * Josue Araya Garcia
 ***
-![HOME](https://github.com/tati2327/Gladiators_Project2/blob/master/img_gladeador.jpg)
