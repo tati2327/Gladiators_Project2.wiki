@@ -1,8 +1,10 @@
 
-Historia de Usuario
-Clasificación
-Descripción
+***
+
 Historia de Usuario 1
+
+***
+
 Interfaz
 Como desarrollador se quiere imprimir una matriz de 10x10 de juego para que el que el juegue pueda visualizar el movimiento del gladiador. 
 Historia de Usuario 2
@@ -167,3 +169,4 @@ Historia de Usuario 25:
 Finalizar el juego
 Condición de parada para cerrar venta
 Desplegar el gráfico de progreso
+> > 
