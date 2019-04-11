@@ -10,7 +10,7 @@ _Instituto Tecnológico de Costa Rica. Área de Ingeniería en Computadores_
 _Algoritmos y Estructuras de Datos II (CE 2103). Primer Semestre 2019_
 ***
 **Estudiantes**: 
-> * Tatiana Chacón Mora
-> * Pablo Carmona Ulate
 > * Josue Araya Garcia
+> * Pablo Carmona Ulate
+> * Tatiana Chacón Mora
 ***
