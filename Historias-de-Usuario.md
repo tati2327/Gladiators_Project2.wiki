@@ -121,7 +121,7 @@
 > * Como desarrollador se quiere que las torretas bajen la resistencia del gladiador para eliminarlo
 
 
-### Historia de Usuario 19 || Lógica 
+### Historia de Usuario 19 || _Lógica_ 
 
 ***
 
