@@ -1,1 +1,1 @@
-![MSS](https://github.com/tati2327/Gladiators_Project2/blob/master/Imagenes/Minimal%20System%20Span%20P2.pdf)
+[MSS](https://github.com/tati2327/Gladiators_Project2/blob/master/Imagenes/Minimal%20System%20Span%20P2.pdf)
