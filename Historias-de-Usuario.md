@@ -5,9 +5,8 @@
 
 * Como desarrollador se quiere imprimir una matriz de 10x10 de juego para que el que el juegue pueda visualizar el movimiento del gladiador. 
 
-***
 
-> Historia de Usuario 2 / Interfaz
+### > Historia de Usuario 2 / Interfaz
 
 ***
 
