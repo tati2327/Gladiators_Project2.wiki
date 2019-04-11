@@ -3,14 +3,14 @@
 ![HOME](https://github.com/tati2327/Gladiators_Project2/blob/master/img_gladeador.jpg)
 
 ***
-Proyecto II – Gladiators GBP. Genetic, Pathfinding & Backtrack
+_Proyecto II – Gladiators GBP. Genetic, Pathfinding & Backtrack_
 
-Instituto Tecnológico de Costa Rica. Área de Ingeniería en Computadores
+_Instituto Tecnológico de Costa Rica. Área de Ingeniería en Computadores_
 
-Algoritmos y Estructuras de Datos II (CE 2103). Primer Semestre 2019
+_Algoritmos y Estructuras de Datos II (CE 2103). Primer Semestre 2019_
 ***
-Estudiantes: 
-* Tatiana Chacón Mora
-* Pablo Carmona Ulate
-* Josue Araya Garcia
+**Estudiantes**: 
+> * Tatiana Chacón Mora
+> * Pablo Carmona Ulate
+> * Josue Araya Garcia
 ***
