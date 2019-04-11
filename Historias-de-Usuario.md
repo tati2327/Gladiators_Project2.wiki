@@ -125,7 +125,7 @@
 
 ***
 
-* Como desarrollador se quiere que cada iteración se corra una después de otra para intentar que un gladiador complete el laberinto 
+> * Como desarrollador se quiere que cada iteración se corra una después de otra para intentar que un gladiador complete el laberinto 
 
 ### Historia de Usuario 20 || _Lógica_ 
 
