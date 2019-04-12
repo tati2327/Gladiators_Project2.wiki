@@ -1,1 +1,1 @@
--------------------
+![Arquitectura](https://github.com/tati2327/Gladiators_Project2/blob/master/Imagenes/arqqqq.jpg)
