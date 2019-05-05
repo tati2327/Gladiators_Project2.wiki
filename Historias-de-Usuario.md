@@ -1,188 +1,146 @@
 
-### Historia de Usuario 1 || _Interfaz_  (1 hora)
+### Historia de Usuario 1 
 
 ***
 
-> * Como desarrollador se quiere imprimir una matriz de 10x10 de juego para que el que el juegue pueda visualizar el movimiento del gladiador. 
+> * Como usuario quiero imprimir una matriz de 10x10 para ver el movimiento del gladiador. 
 
-
-### Historia de Usuario 2 || _Interfaz_ (2.5 horas)
-
-***
-
-> * Como desarrollador al iniciar el juego se quiere ver una pantalla de inicio, pantalla de juego, fin de juego y datos de poblaciones para que el que juegue tenga un conocimiento de cuando empieza a jugar y cómo progresa el juego. 
-
-
-### Historia de Usuario 3 || _Interfaz_ (1 hora)
+### Historia de Usuario 2
 
 ***
 
-> * Como desarrollador se quiere que por ronda se coloquen obstáculos al azar en distintas posiciones de la matriz para que el juego tenga dificultad y el gladiador no pueda completar el laberinto. 
+> * Como usuario al iniciar el juego quiero ver una pantalla al inicio, durante y al final del juego para ver cuando empieza a correr el gladiador y todo su progreso hasta atravesar la matriz. 
 
-
-### Historia de Usuario 4 || _Interfaz_ (3 horas)
-
-***
-
-> * Como desarrollador se quiere que al gladiador al ser entregada una lista de coordenadas se mueva por el mapa
-
- ### Historia de Usuario 5 || _Lógica_ (2 horas)
+### Historia de Usuario 3
 
 ***
 
-> * Crear clase torres y clase flechas para poner obstáculos en el laberinto
+> * Como usuario quiero que por iteración se coloquen 3 obstáculos al azar en distintas posiciones de la matriz para que el juego tenga dificultad y el gladiador no pueda completar el laberinto fácilmente. 
 
-### Historia de Usuario 6 || _Lógica_ (4.5 horas)
-
-***
-
-> * Como desarrollador se quiere ver en funcionamiento el algoritmo A* para incorporarlo en la lógica del juego
-
-
-###  Historia de Usuario 7 || _Lógica_ (6 horas)
-
+### Historia de Usuario 4
 
 ***
 
-> * Como desarrollador se quiere crear un algoritmo genético para crear una población de gladiadores
+> * Como usuario quiero que el gladiador se mueva en la matriz según una lista de coordenadas para tener control de su ruta
 
-
-### Historia de Usuario 8 || _Lógica_ (3 horas)
-
+ ### Historia de Usuario 5 
 
 ***
 
-> * Como desarrollador se quiere crear una clase gladiador para manejar todas sus características 
+> * Como usuario quiero 3 torres diferentes para poner varios obstáculos en la matriz
 
-
-### Historia de Usuario 9 || _Lógica_ (2 horas)
-
+### Historia de Usuario 6 
 
 ***
 
-> * Como desarrollador se quiere correr el algoritmo A* y que este me retorne una lista de coordenadas para que el gladiador sepa a dónde dirigirse 
+> * Como usuario quiero ver en funcionamiento el algoritmo A* para que encuentre la mejor ruta del gladiador
 
-
-### Historia de Usuario 10 || _Lógica_ (1.5 horas)
-
+###  Historia de Usuario 7
 
 ***
 
-> * Como desarrollador se quiere  llevar un contador de la cantidad de iteraciones corridas para saber cuando aplicar movimiento a las torres o agregar más
+> * Como usuario quiero que mi gladiador se seleccione de una población inicial para poder aplicarle algoritmos genéticos
 
-
-### Historia de Usuario 11 || _Lógica_ (1 hora)
-
+### Historia de Usuario 8
 
 ***
 
-> * Como desarrollador se quiere saber si el gladiador logró o no logró salir del laberinto para terminar el juego o enviar a otro gladiador
+> * Como usuario quiero que mi gladiador tenga distintas característica para así saber cual de es el mejor gladiador entre mi población 
 
-
-### Historia de Usuario 12 || _Servidor-Cliente_ (1 hora)
-
+### Historia de Usuario 9
 
 ***
 
-> * Como desarrollador se quiere poner enviar datos entre el servidor y el cliente para poner tener la lógica e imprimirla en la pantalla
+> * Como usuario quiero correr el algoritmo A* y que este me retorne una lista de coordenadas para que el gladiador siga esa ruta 
 
+### Historia de Usuario 10
+***
 
-### Historia de Usuario 13 || _Interfaz_ (1.5 horas)
+> * Como usuario quiero llevar un contador de la cantidad de iteraciones corridas para saber cuando aplicar movimiento a las torres o agregar más y cuantas generaciones han pasado
 
+### Historia de Usuario 11 
 
 ***
 
-> * Como desarrollador se quiere que las torres se agreguen cada  iteración para aumentar la dificultad del juego
+> * Como usuario quiero saber si el gladiador logró o no logró salir del laberinto para terminar el juego o enviar a otro gladiador
 
-
-### Historia de Usuario 14 || _Interfaz_ (4 horas)
-
+### Historia de Usuario 12
 
 ***
 
-> * Como desarrollador se quiere ver animación en los ataques de las torres para que el que juegue sepa de donde está siendo atacado
+> * Como usuario quiero poder enviar datos entre un servidor y un cliente para que mi servidor maneje la lógica del juego 
 
-### Historia de Usuario 15 || _Interfaz_ (1 hora)
-
-
-***
-
-> * Como desarrollador se quiere ver los datos del gladiador que está en juego para saber su resistencia y su evolución 
-
-
-### Historia de Usuario 16 || _Interfaz_ (1 hora)
-
+### Historia de Usuario 13
 
 ***
 
-> * Como desarrollador se quiere ver un cronómetro del tiempo del gladiador en el laberinto para saber el tiempo que le tomó recorrer el laberinto
+> * Como usuario quiero que las torres se agreguen cada  iteración para aumentar la dificultad del juego
 
-### Historia de Usuario 17 || _Lógica_ (2 horas)
-
-
-***
-
-> * Como desarrollador quiero escoger el gladiador más fuerte de una población para enviarlo al laberinto 
-
-
-### Historia de Usuario 18 || _Lógica_ (2 horas)
-
+### Historia de Usuario 14
 
 ***
 
-> * Como desarrollador se quiere que las torretas bajen la resistencia del gladiador para eliminarlo
+> * Como usuario quiero ver animación en los ataques de las torres para que se vea de donde está siendo atacado el gladiador
 
-
-### Historia de Usuario 19 || _Lógica_ (2 horas)
-
+### Historia de Usuario 15
 
 ***
 
-> * Como desarrollador se quiere que cada iteración se corra una después de otra para intentar que un gladiador complete el laberinto 
+> * Como usuario quiero ver los datos del gladiador que está en la matriz para saber sus características
 
-### Historia de Usuario 20 || _Lógica_ (2 horas)
-
-
-***
-
-> * Como desarrollador quiero que después de cada iteración los gladiadores tengan una evolución y mejoren para que pueden salir del laberinto o lleguen más lejos
-
-### Historia de Usuario 21 || _Servidor-Cliente_ (3 horas)
-
+### Historia de Usuario 16
 
 ***
 
-> * Como desarrollador se quiere recibir toda la información del gladiador y sus estadísticas para imprimirlas en pantalla y ver la progresión de los gladiadores 
+> * Como usuario quiero ver un cronómetro del tiempo que se tomo el A* en calcular la ruta para saber su eficiencia
 
-### Historia de Usuario 22 || _Interfaz_ (3 horas)
-
-
-***
-
-> * Como desarrollador se quiere ver el gráfico de la evolución de los gladiadores al finalizar el juego para imprimirlo en pantalla y el que juegue pueda verlo en pantalla 
-
-### Historia de Usuario 23 || Lógica (2 horas)
-
+### Historia de Usuario 17
 
 ***
 
-> * Como desarrollador se quiere mover las torres una posición por cada movimiento del gladiador cada 3 iteraciones 
+> * Como usuario quiero escoger el gladiador más fuerte de una población para enviarlo al laberinto 
 
-### Historia de Usuario 24 || _Lógica_ (3 horas)
-
-
-***
-
-> * Como desarrollador se quiere manejar los datos de los gladiadores para representarlos en un gráfico 
-
-
-### Historia de Usuario 25 || _Lógica_ (2 horas)
-
+### Historia de Usuario 18
 
 ***
 
-> * Como desarrollador se quiere finalizar el juego para completar el juego y mostrar el gráfico de evolución 
+> * Como usuario quiero que las torres bajen la resistencia del gladiador para eliminarlo
 
+### Historia de Usuario 19
+
+***
+
+> * Como usuario quiero que cada iteración se corra una después de otra para intentar que al menos un gladiador complete el laberinto
+
+### Historia de Usuario 20
+
+***
+
+> * Como usuario quiero que después de cada iteración los gladiadores tengan una evolución y mejoren para que puedan salir del laberinto o lleguen cada vez más lejos
+
+### Historia de Usuario 21
+
+***
+
+> * Como usuario quiero imprimir al final de la partida un gráfico de estadísticas para ver la evolución de los gladiadores 
+
+### Historia de Usuario 22
+
+***
+
+> * Como usuario quiero mover las torres una posición por cada movimiento del gladiador cada 3 iteraciones para que la dificultad aumente
+
+### Historia de Usuario 24 
+
+***
+
+> * Como usuario quiero manejar los datos de los gladiadores para representarlos en un gráfico 
+
+### Historia de Usuario 25
+
+***
+
+> * Como usuario quiero finalizar el juego para completarlo y mostrar un gráfico de evolución 
 
 ***
 
