@@ -1,4 +1,4 @@
-> "Cada generación de Gladiadores selecciona los individuos con las mejores características. Se debe
+### > "Cada generación de Gladiadores selecciona los individuos con las mejores características. Se debe
 implementar un algoritmo genético sobre las dos poblaciones. La forma de calcular el mejor gladiador queda a
 criterio de cada grupo."<br> **Proyecto II – Gladiators GBP 
 Genetic, Pathfinding**
@@ -13,4 +13,4 @@ Para implementar el algoritmo genético se siguieron los siguientes pasos:
 * Reordenar la lista de gladiadores en base al fitness.
 * Aumentarle la edad a cada gladiador despues de cada iteración.
 
-## Población inicial
+###  Población inicial
