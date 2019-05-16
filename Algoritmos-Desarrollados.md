@@ -3,6 +3,6 @@ implementar un algoritmo genético sobre las dos poblaciones. La forma de calcul
 criterio de cada grupo."<br> **Proyecto II – Gladiators GBP 
 Genetic, Pathfinding**
 
-#Algoritmo Genético
+# Algoritmo Genético
 Para implementar el algoritmo genético se siguieron los siguientes pasos:
 * Crear una población incial
