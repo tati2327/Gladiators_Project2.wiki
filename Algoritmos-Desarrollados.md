@@ -31,6 +31,8 @@ Para el cruce es necesario utilizar una string de 40 ceros como base, el cual ut
 
 Ya teniendo conocimiento de lo anterior, el cruce consiste en tomar 2 de los mejores gladiadores y cruzar sus genes entre si, sin embargo es importante que para cruzar los genes se debe realizar de forma binaria para poder interpretarlo como cromosomas y que el cruce en realidad sea de la forma más minuciosa. La decisión de cual gen tomar de cada padre se realiza con las mascaras de cruce.
 
+![](https://github.com/tati2327/Gladiators_Project2/blob/master/Imagenes/Captura%20de%20pantalla%20de%202019-05-16%2000-05-39.png)
+
 ![](https://github.com/tati2327/Gladiators_Project2/blob/b24933d19a604f9c63f354a865bea727584a6c2d/Imagenes/Captura%20de%20pantalla%20de%202019-05-16%2000-00-33.png)
 
 ### Mutación e inversión
