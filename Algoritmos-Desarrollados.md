@@ -12,3 +12,5 @@ Para implementar el algoritmo genético se siguieron los siguientes pasos:
 * Realizar la mutación y la inversión.
 * Reordenar la lista de gladiadores en base al fitness.
 * Aumentarle la edad a cada gladiador despues de cada iteración.
+
+## Población inicial
