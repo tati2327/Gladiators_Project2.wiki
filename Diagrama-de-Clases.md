@@ -1,1 +1,1 @@
-![](https://github.com/tati2327/Gladiators_Project2/blob/master/Imagenes/Diagram%20Class)
+![](https://github.com/tati2327/Gladiators_Project2/commit/fcaf204837ca2cb6d5fb2344b5219eb8c39130c2?short_path=15e00d6#diff-15e00d6deccb3c53e63d3a480f57fb79)
