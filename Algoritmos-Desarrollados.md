@@ -1,4 +1,4 @@
-### > "Cada generación de Gladiadores selecciona los individuos con las mejores características. Se debe
+> "Cada generación de Gladiadores selecciona los individuos con las mejores características. Se debe
 implementar un algoritmo genético sobre las dos poblaciones. La forma de calcular el mejor gladiador queda a
 criterio de cada grupo."<br> **Proyecto II – Gladiators GBP 
 Genetic, Pathfinding**
@@ -23,4 +23,4 @@ La probabilidad de supervivencia en la siguiente generación la calculamos con l
 La generaciones esperadas se calculan en base al indice que posea ese gladiador en la lista y luego se divide entre 6 que es la cantidad de nuevos gladiadores por iteración.
 
 El fitness se calcula como la sumatoria de la resistencia, las generaciones esperadas y la probabilidad de supervivencia en la siguiente generación.
-![](https://github.com/tati2327/Gladiators_Project2/commit/08d59e8f17681cae9765be2768c5666d6052ff3c?short_path=0529a6f#diff-0529a6f3f8b09827978d80d650f73d94)
+![](https://github.com/tati2327/Gladiators_Project2/blob/08d59e8f17681cae9765be2768c5666d6052ff3c/Captura%20de%20pantalla%20de%202019-05-15%2023-32-57.png)
