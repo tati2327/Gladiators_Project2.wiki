@@ -24,3 +24,21 @@ La generaciones esperadas se calculan en base al indice que posea ese gladiador 
 
 El fitness se calcula como la sumatoria de la resistencia, las generaciones esperadas y la probabilidad de supervivencia en la siguiente generación.
 ![](https://github.com/tati2327/Gladiators_Project2/blob/08d59e8f17681cae9765be2768c5666d6052ff3c/Captura%20de%20pantalla%20de%202019-05-15%2023-32-57.png)
+
+### Cruce genético
+
+Para el cruce es necesario utilizar una string de 40 ceros como base, el cual utilizaremos al momento de pasar el valor de cada atributo a "binario" donde la función convertToString va poner una cantidad de 1's equivalente al integer que tiene el gen. Otro aspecto a tomar en cuenta es que se utilizarán mascaras de cruce.
+
+Ya teniendo conocimiento de lo anterior, el cruce consiste en tomar 2 de los mejores gladiadores y cruzar sus genes entre si, sin embargo es importante que para cruzar los genes se debe realizar de forma binaria para poder interpretarlo como cromosomas y que el cruce en realidad sea de la forma más minuciosa. La decisión de cual gen tomar de cada padre se realiza con las mascaras de cruce.
+
+![](https://github.com/tati2327/Gladiators_Project2/blob/b24933d19a604f9c63f354a865bea727584a6c2d/Imagenes/Captura%20de%20pantalla%20de%202019-05-16%2000-00-33.png)
+
+### Mutación e inversión
+Estas partes tan importantes del algoritmo genético se realizan con el fin de brindar una mayor varianza al material genético que posee la generación.
+
+Para la mutación se utiliza el mismo concepto de pasar el valor del gen a "binario". Aquí lo que se hace es tomar un bit de forma aleatoria de la cadena de cromosomas y se invierte.
+
+Para la inversión lo que se hace es tomar una subcadena aleatoria de la cadena principal del gen y aplicarle el complemento, en este caso se está utilizando el complemento tipo a1.
+
+
+
